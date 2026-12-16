@@ -1,0 +1,15 @@
+name = "king90-image-workflow"
+main = "src/index.ts"
+compatibility_date = "2026-12-16"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "king90-images"
+
+[ai]
+binding = "AI"
+
+[[workflows]]
+name = "king90-image-processing"
+binding = "IMAGE_WORKFLOW"
+class_name = "ImageProcessingWorkflow"
